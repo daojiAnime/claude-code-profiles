@@ -37,6 +37,7 @@ This repository contains reusable profiles for [Claude Code](https://claude.com/
     ├── hexo-butterfly/      # Hexo Butterfly theme
     ├── nb-log-skill/        # Python nb_log library
     ├── prompter/            # Prompt engineering best practices
+    ├── resume-new/          # Resume latest session across harnesses
     ├── seo-audit/           # SEO audit toolkit
     └── seo-specialist/      # SEO content optimization
 ```
@@ -64,6 +65,7 @@ This repository contains reusable profiles for [Claude Code](https://claude.com/
 | `hexo-butterfly` | Hexo Butterfly theme configuration and customization |
 | `nb-log-skill` | Python nb_log logging library usage guide |
 | `prompter` | Prompt engineering techniques and best practices |
+| `resume-new` | Resume the latest conversation for the current project across agent harnesses (Claude Code, Codex, OMP, Antigravity) |
 | `seo-audit` | Website SEO audit and analysis |
 | `seo-specialist` | SEO content writing and optimization |
 
@@ -127,6 +129,7 @@ Claude Code 配置、自定义命令和技能的集合，用于增强 AI 辅助�
     ├── hexo-butterfly/      # Hexo Butterfly 主题
     ├── nb-log-skill/        # Python nb_log 日志库
     ├── prompter/            # 提示词工程最佳实践
+    ├── resume-new/          # 跨 harness 恢复最近会话
     ├── seo-audit/           # SEO 审计工具包
     └── seo-specialist/      # SEO 内容优化
 ```
@@ -154,6 +157,7 @@ Claude Code 配置、自定义命令和技能的集合，用于增强 AI 辅助�
 | `hexo-butterfly` | Hexo Butterfly 主题配置和自定义 |
 | `nb-log-skill` | Python nb_log 高性能日志库使用指南 |
 | `prompter` | 提示词工程技术和最佳实践 |
+| `resume-new` | 跨 agent harness（Claude Code、Codex、OMP、Antigravity）恢复当前项目最近的会话 |
 | `seo-audit` | 网站 SEO 审计和分析 |
 | `seo-specialist` | SEO 内容写作和优化 |
 
